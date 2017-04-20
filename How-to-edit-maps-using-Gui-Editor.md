@@ -1,6 +1,3 @@
-Welcome to the libgdx-mario wiki!
-
-## Help for Map Editor
 ![Screen shot Map Editor](https://preview.ibb.co/hvKKMQ/Screen_Shot_2017_04_20_at_12_45_03_PM.png)
 ### Map Layout
 Map for any level consists of 3 maps(defined in text files) 
