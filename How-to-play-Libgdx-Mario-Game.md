@@ -9,7 +9,7 @@
 
 ### Game Screen
 ![Game Screen](https://i2.wp.com/simphy.com/wp-content/uploads/2016/12/sm1-512x250.png?fit=512%2C250&ssl=1)
-<br>Main game screen, press escape key to pause the game.
+<br>Main game screen, press escape key to pause the game.<br>
 **Controls**
 * Left and right Key to move mario (tilt screen in android)
 * Space to jump (tap on screen)
