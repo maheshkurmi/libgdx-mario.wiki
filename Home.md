@@ -14,5 +14,5 @@ Now use main menu>>open to open map file , you can choose any of above 3 map fil
 * Select tool from tollbar and click on map area to add the item/creature to map. 
 * Right click on the item to remove it from map
 * Background and foreground maps can be added by hiding other 2 maps from toolbar toggle buttons names as BM, MM and FM. For example to edit BM, hide MM and FM. 
-###Testing and saving Maps
+### Testing and saving Maps
 Map can be tested on fly by clicking run menu, once you are satisfied click save to overwrite all 3 map loaded
