@@ -8,7 +8,7 @@ Map for any level consists of 3 maps(defined in text files)
 Editor can be opened by running file /libgdx-mario/java-mario-src/com/shikhar/mario/editor/Gui.java.
 Now use main menu>>open to open map file , you can choose any of above 3 map file, it will automatically load all 3 files.
 ### Editing maps
-* Select tool from tollbar and click on map area to add the item/creature to map. 
+* Select tool from toolbar and click on map area to add the item/creature to map. 
 * Right click on the item to remove it from map
 * Background and foreground maps can be added by hiding other 2 maps from toolbar toggle buttons names as BM, MM and FM. For example to edit BM, hide MM and FM. 
 ### Testing and saving Maps
